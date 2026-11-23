@@ -7,7 +7,7 @@ namespace HealthSystem.Debugging
     public class DebugInputs : MonoBehaviour
     {
         [SerializeField]
-        HealthComponant healthComponant;
+        HealthComponent healthComponant;
         public void DoSomeDamage(InputAction.CallbackContext context)
         {
             if (context.started)

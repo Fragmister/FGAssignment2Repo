@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace HealthSystem.Components
 {
-    public class HealthComponant : MonoBehaviour
+    public class HealthComponent : MonoBehaviour
     {
         public float maxHealth;
         [HideInInspector]
@@ -32,7 +32,7 @@ namespace HealthSystem.Components
 
         public virtual void Death()
         {
-
+            
         }
     }
 }

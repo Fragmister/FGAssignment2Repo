@@ -4,7 +4,7 @@ using UnityEngine.UI;
 public class HealthUI : MonoBehaviour
 {
     [SerializeField]
-    HealthComponant healthComponant;
+    HealthComponent healthComponent;
     [SerializeField]
     Image healthBar, delayedBar;
 
@@ -12,7 +12,7 @@ public class HealthUI : MonoBehaviour
 
     private void Update()
     {
-        float healthpercent = healthComponant.currentHealth / healthComponant.maxHealth;
+        float healthpercent = healthComponent.currentHealth / healthComponent.maxHealth;
         healthBar.fillAmount = healthpercent;
         delayedBar.fillAmount = Mathf.Lerp(delayedBar.fillAmount, healthpercent, Time.deltaTime);
     }
