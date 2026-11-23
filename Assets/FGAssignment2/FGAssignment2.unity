@@ -734,7 +734,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.50381696, g: 0.59119487, b: 0.5097309, a: 1}
+  m_Color: {r: 0.17644204, g: 0.37106913, b: 0.1668644, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -810,7 +810,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bb6475c70b439a49a104a53be5a45ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthUI
-  healthComponant: {fileID: 595898127}
+  healthComponent: {fileID: 595898127}
   healthBar: {fileID: 1091179519}
   delayedBar: {fileID: 1117877289}
 --- !u!1 &2073391162
