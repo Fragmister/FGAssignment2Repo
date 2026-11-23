@@ -7,7 +7,7 @@ public class Landmine : MonoBehaviour
     {
         if (other.gameObject.TryGetComponent<HealthComponent>(out HealthComponent component))
         {
-            component.Damage(100);
+            component.Damage(75);
             Destroy(gameObject);
         }
     }
