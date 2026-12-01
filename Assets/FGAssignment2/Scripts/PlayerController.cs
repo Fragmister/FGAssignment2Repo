@@ -59,6 +59,11 @@ public class PlayerController : MonoBehaviour
 
         float oldY = moveDirection.y;
 
-        Vector2 newSpeed = new Vector2(moveVector.y * currentMoveSpeed, currentMoveSpeed.x * currentMoveSpeed);
+        Vector2 newSpeed = new Vector2(moveVector.y * currentMoveSpeed, moveVector.x * currentMoveSpeed);
+
+        moveDirection = (forward * newSpeed.x) + (right * newSpeed.y);
+        moveDirection.y = oldY;
+
+        characterController.Move(moveDirection * Time.deltaTime);
     }
 }
