@@ -1,16 +1,19 @@
 using UnityEngine;
+using HealthSystem.Components;
 
 public class SHealthPack : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField]
+    HealthComponent healthComponent;
+    public void OnTriggerEnter(Collider other)
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        if(other.gameObject.tag == "healPickup")
+        {
+            if (healthComponent.currentHealth < 75)
+            {
+                healthComponent.currentHealth = healthComponent.currentHealth + 25;
+                Destroy(other.gameObject);
+            }
+        }
     }
 }
