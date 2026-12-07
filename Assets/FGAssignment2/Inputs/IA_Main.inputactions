@@ -21,105 +21,11 @@
                 {
                     "name": "",
                     "id": "ccd98e5b-6180-4a10-a6ba-a222d4c5a525",
-                    "path": "<Keyboard>/backquote",
+                    "path": "<Keyboard>/backslash",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "DebugInput",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                }
-            ]
-        },
-        {
-            "name": "Movement",
-            "id": "eba2636d-87d9-4ab5-88fc-a895a8534f14",
-            "actions": [
-                {
-                    "name": "New action",
-                    "type": "Value",
-                    "id": "624f37c2-6870-4313-a8db-49d4759eeca0",
-                    "expectedControlType": "Vector2",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": true,
-                    "priority": 0
-                },
-                {
-                    "name": "Look",
-                    "type": "Value",
-                    "id": "b4d22bd2-47ff-47b7-8125-59cd5971c780",
-                    "expectedControlType": "Vector2",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": true,
-                    "priority": 0
-                }
-            ],
-            "bindings": [
-                {
-                    "name": "WASD",
-                    "id": "af36e53e-4e18-4370-9d6e-fa8d121977fd",
-                    "path": "2DVector",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": true,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "up",
-                    "id": "d8524ceb-a2b5-48f1-a0ba-0df17ebc0fb0",
-                    "path": "<Keyboard>/w",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "down",
-                    "id": "e96410df-c6d6-428c-8929-2fac9ab29748",
-                    "path": "<Keyboard>/s",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "left",
-                    "id": "8a823523-434a-46e9-8ab3-edf13552f1ee",
-                    "path": "<Keyboard>/a",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "right",
-                    "id": "90763ef2-4c05-4f96-a6be-448f466635c9",
-                    "path": "<Keyboard>/d",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "",
-                    "id": "b40587eb-ec94-4f42-8446-620d9b692949",
-                    "path": "<Pointer>/delta",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";keyboard",
-                    "action": "Look",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
